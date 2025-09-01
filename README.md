@@ -1,2 +1,4 @@
 # Introduction
-Berisi mengenai pengenalan user
+Name : Reyvaldi Harlandy
+Inspiration : Game designer 
+List of Projects :
